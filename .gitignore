@@ -14,3 +14,11 @@ google-session.bin
 !.env.example
 
 artistwave/youtube-bundled-config.js
+
+# Editor & machine-local MCP config
+.cursor/
+.mcp.json
+
+# Editor & machine-local MCP config
+.cursor/
+.mcp.json
